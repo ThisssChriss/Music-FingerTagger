@@ -1,0 +1,21 @@
+<svg width="512" height="256" viewBox="0 0 512 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandWave" x1="96" y1="110" x2="416" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="210" y1="210" x2="460" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <path d="M128 106v12M142 94v36M156 86v52M170 98v28" stroke="#06b6d4" stroke-width="6" stroke-linecap="round"/>
+  <path d="M342 98v28M356 86v52M370 94v36M384 106v12" stroke="#ec4899" stroke-width="6" stroke-linecap="round"/>
+  <path d="M196 142c0-34 26-60 60-60s60 26 60 60" stroke="url(#brandWave)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M214 152c0-24 18-42 42-42s42 18 42 42" stroke="url(#brandWave)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M232 162c0-14 10-24 24-24s24 10 24 24" stroke="url(#brandWave)" stroke-width="7" stroke-linecap="round"/>
+  <rect x="292" y="42" width="44" height="26" rx="6" transform="rotate(-24 292 42)" fill="#1e1b4b" stroke="#38bdf8" stroke-width="4"/>
+  <text x="48" y="218" font-family="Inter, Segoe UI, sans-serif" font-weight="800" font-size="44" fill="#0ea5e9">Music</text>
+  <text x="190" y="218" font-family="Inter, Segoe UI, sans-serif" font-weight="400" font-size="44" fill="url(#textGrad)">Fingertagger</text>
+</svg>

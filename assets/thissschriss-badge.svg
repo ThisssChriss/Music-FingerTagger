@@ -1,0 +1,9 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="32" fill="#050505"/>
+  <circle cx="128" cy="128" r="110" stroke="#991b1b" stroke-width="4" stroke-dasharray="8 4"/>
+  <text x="128" y="54" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="800" font-size="22" fill="#dc2626" letter-spacing="3">THISS CHRISS</text>
+  <rect x="86" y="128" width="84" height="48" rx="6" fill="#1f0707" stroke="#ef4444" stroke-width="3"/>
+  <path d="M128 74c-18 0-32 14-32 32v18h64v-18c0-18-14-32-32-32z" fill="#450a0a" stroke="#ef4444" stroke-width="3"/>
+  <rect x="108" y="102" width="40" height="10" rx="3" fill="#ef4444"/>
+  <text x="128" y="216" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="800" font-size="22" fill="#dc2626" letter-spacing="3">THISS CHRISS</text>
+</svg>
